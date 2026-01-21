@@ -46,7 +46,12 @@ p {
 
 .whatsapp {
   background: #0ddb59;
-  color: rgb(12, 12, 12);
+  color: rgb(0, 0, 0);
+}
+.subtitle {
+  font-size: 12px;
+  color: hsl(0, 2%, 21%);
+  margin-top: 4px;
 }
 
 .instagram {
